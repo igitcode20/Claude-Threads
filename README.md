@@ -1,6 +1,28 @@
-
-
 # Claude Threads
+
+Think of it as screen-sharing for AI pair programming, but everyone can type
+
+[![npm version](https://img.shields.io/npm/v/claude-threads.svg)](https://www.npmjs.com/package/claude-threads) [![npm downloads](https://img.shields.io/npm/dm/claude-threads.svg)](https://www.npmjs.com/package/claude-threads) [![CI](https://github.com/anneschuth/claude-threads/actions/workflows/ci.yml/badge.svg)](https://github.com/anneschuth/claude-threads/actions/workflows/ci.yml) [![Coverage](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/anneschuth/4951f9235658e276208942986092e5ab/raw/coverage-badge.json)](https://github.com/anneschuth/claude-threads/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0) [![Node](https://img.shields.io/node/v/claude-threads.svg)](https://nodejs.org/) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/anneschuth/claude-threads/pulls)
+
+## Table of contents
+
+- [How it works](#how-it-works)
+- [Features](#features)
+- [What Claude can do in your chat](#what-claude-can-do-in-your-chat)
+- [Quick Start](#quick-start)
+- [Session Commands](#session-commands)
+- [Interactive Controls](#interactive-controls)
+- [Collaboration](#collaboration)
+- [Git Worktrees](#git-worktrees)
+- [Access Control](#access-control)
+- [How it compares](#how-it-compares)
+- [Staying connected](#staying-connected)
+- [Documentation](#documentation)
+- [Integrations](#integrations)
+- [Updates](#updates)
+- [Support the Project](#support-the-project)
+
+---
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/anneschuth/claude-threads/main/website/assets/logo.svg" alt="claude-threads logo: a chat-thread spine next to the letters CT" width="200">
@@ -11,14 +33,6 @@
 <p align="center">
   <a href="https://claude-threads.run"><strong>claude-threads.run</strong></a>
 </p>
-
-[![npm version](https://img.shields.io/npm/v/claude-threads.svg)](https://www.npmjs.com/package/claude-threads)
-[![npm downloads](https://img.shields.io/npm/dm/claude-threads.svg)](https://www.npmjs.com/package/claude-threads)
-[![CI](https://github.com/anneschuth/claude-threads/actions/workflows/ci.yml/badge.svg)](https://github.com/anneschuth/claude-threads/actions/workflows/ci.yml)
-[![Coverage](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/anneschuth/4951f9235658e276208942986092e5ab/raw/coverage-badge.json)](https://github.com/anneschuth/claude-threads/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Node](https://img.shields.io/node/v/claude-threads.svg)](https://nodejs.org/)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/anneschuth/claude-threads/pulls)
 
 **Run Claude Code from your team's chat.** The bot lives on your machine, next to your checkout and your local tools. Sessions stream live into Slack or Mattermost threads where teammates watch and steer what Claude does. No cloud sandbox and no enterprise plan required: it works with the Claude subscription or API key you already have.
 
@@ -246,10 +260,10 @@ claude-threads is free and open source, and will stay that way. It is developed 
 
 **Using claude-threads at work?** If your team relies on this bot day-to-day, ask whether your organization can sponsor it. Many organizations (especially in the public sector) have policies that encourage supporting the open source they depend on, and a single organizational sponsorship goes a long way. Need an invoice or a different payment route? [Open an issue](https://github.com/anneschuth/claude-threads/issues) or reach out.
 
+## Contributing
+
+Open an issue before a large change.
+
 ## License
 
-Apache-2.0
-
----
-
-_claude-threads is an [Axolotl Systems](https://axolotl.systems) project._
+`Apache-2.0` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
